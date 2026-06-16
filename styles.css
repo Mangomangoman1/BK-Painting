@@ -193,7 +193,7 @@ em.serif { font-style: italic; color: var(--brass); }
   margin-top: 2px;
 }
 
-.nav-links { display: flex; align-items: center; gap: 2.1rem; }
+.nav-links { display: flex; align-items: center; gap: 1.45rem; margin-left: 1.4rem; margin-right: auto; }
 .nav-links a {
   font-family: var(--mono);
   font-size: 0.74rem;
@@ -220,6 +220,17 @@ em.serif { font-style: italic; color: var(--brass); }
 }
 .nav-phone:hover { color: var(--brass); }
 .nav-phone svg { width: 15px; height: 15px; }
+
+/* Unscrolled (transparent bar over the green hero panel): lighten the
+   right-hand cluster — phone + CTA — so they read against the green.
+   Reverts automatically once .scrolled adds the solid plaster bar. */
+.nav:not(.scrolled) .nav-phone { color: var(--plaster); }
+.nav:not(.scrolled) .nav-phone:hover { color: var(--brass-light); }
+.nav:not(.scrolled) .nav-cta .btn-primary {
+  background: var(--plaster); color: var(--ink);
+  box-shadow: 0 1px 0 0 var(--brass) inset, 0 14px 30px -16px rgba(0,0,0,0.45);
+}
+.nav:not(.scrolled) .nav-cta .btn-primary:hover { background: var(--brass); color: #fff; }
 
 .nav-toggle { display: none; width: 40px; height: 40px; flex-direction: column; gap: 5px; align-items: center; justify-content: center; }
 .nav-toggle span { width: 22px; height: 1.6px; background: var(--ink); transition: transform 0.3s var(--ease), opacity 0.3s var(--ease); }
@@ -254,7 +265,7 @@ em.serif { font-style: italic; color: var(--brass); }
   position: relative;
   min-height: 100svh;
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
+  grid-template-columns: 1.14fr 0.86fr;
   align-items: stretch;
   isolation: isolate;
   background: var(--plaster);
@@ -306,7 +317,7 @@ em.serif { font-style: italic; color: var(--brass); }
   position: relative;
   overflow: hidden;
   background: linear-gradient(155deg, var(--green) 0%, var(--green-deep) 60%, var(--espresso) 130%);
-  clip-path: polygon(8% 0, 100% 0, 100% 100%, 0 100%, 2% 64%, 6% 30%);
+  clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%, 3% 64%, 13% 30%);
 }
 .hero-paint::before { /* brush streaks */
   content: "";
@@ -316,36 +327,27 @@ em.serif { font-style: italic; color: var(--brass); }
     repeating-linear-gradient(92deg, rgba(0,0,0,0.06) 0 1px, transparent 1px 16px);
   mix-blend-mode: soft-light;
 }
-.hero-paint::after { /* brass drip detail at base of stroke */
-  content: "";
-  position: absolute; left: 9%; top: 0; width: 3px; height: 0;
-  background: linear-gradient(var(--brass), transparent);
-  border-radius: 0 0 3px 3px;
-  animation: drip 2.6s 1.4s var(--ease) forwards;
-}
-@keyframes drip { to { height: 42%; } }
-
 /* paint-chip fan deck rail floating on the paint panel */
 .fan-deck {
   position: absolute;
   right: clamp(1.5rem, 4vw, 3.4rem);
   bottom: clamp(2rem, 6vh, 4rem);
-  width: clamp(116px, 12vw, 150px);
+  width: clamp(150px, 14vw, 188px);
   display: flex; flex-direction: column;
   background: var(--card);
-  padding: 0.55rem;
+  padding: 0.7rem;
   border-radius: 3px;
   box-shadow: 0 30px 60px -28px rgba(0,0,0,0.55);
   transform: rotate(3deg);
 }
 .fan-deck .fd-head {
-  font-family: var(--mono); font-size: 0.55rem; letter-spacing: 0.22em; text-transform: uppercase;
-  color: var(--ink-soft); padding: 0.3rem 0.35rem 0.55rem; display: flex; justify-content: space-between;
+  font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--ink-soft); padding: 0.35rem 0.4rem 0.65rem; display: flex; justify-content: space-between;
 }
 .fan-deck .swatch {
-  height: 30px; border-radius: 2px; margin-bottom: 4px;
-  display: flex; align-items: center; padding-inline: 0.55rem;
-  font-family: var(--mono); font-size: 0.52rem; letter-spacing: 0.08em;
+  height: 38px; border-radius: 2px; margin-bottom: 6px;
+  display: flex; align-items: center; padding-inline: 0.7rem;
+  font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.08em;
 }
 .fan-deck .swatch .hex { margin-left: auto; opacity: 0.7; }
 
@@ -709,7 +711,7 @@ em.serif { font-style: italic; color: var(--brass); }
 /* ============================================================
    RESPONSIVE
    ============================================================ */
-@media (max-width: 1080px) {
+@media (max-width: 1200px) {
   .hero { grid-template-columns: 1fr; min-height: auto; }
   .hero-paint { min-height: 320px; clip-path: polygon(0 6%, 100% 0, 100% 100%, 0 100%); order: 2; }
   .hero-content { order: 1; padding-top: clamp(7rem, 14vh, 9rem); }

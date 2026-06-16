@@ -21,8 +21,8 @@
 
     .hero-paint { animation: paintReveal 1.15s 0.15s var(--ease) both; }
     @keyframes paintReveal {
-      from { clip-path: polygon(8% 0, 8% 0, 8% 100%, 0 100%, 2% 64%, 6% 30%); }
-      to   { clip-path: polygon(8% 0, 100% 0, 100% 100%, 0 100%, 2% 64%, 6% 30%); }
+      from { clip-path: polygon(22% 0, 22% 0, 22% 100%, 0 100%, 3% 64%, 13% 30%); }
+      to   { clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%, 3% 64%, 13% 30%); }
     }
     .hero-eyebrow, .hero-sub, .hero-actions, .hero-chips { opacity: 0; animation: fade-up 0.9s var(--ease) forwards; }
     .hero-eyebrow { animation-delay: 0.3s; }
@@ -32,6 +32,12 @@
     .fan-deck { opacity: 0; animation: fade-up 0.9s 1.25s var(--ease) forwards; }
     @keyframes fade-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
     .fan-deck { transform: none; } /* override base rotate handled below */
+
+    /* On stacked (tablet/mobile) layouts, skip the diagonal reveal so the
+       full-width painted panel isn't clipped by the desktop animation. */
+    @media (max-width: 1200px) {
+      .hero-paint { animation: none; clip-path: polygon(0 6%, 100% 0, 100% 100%, 0 100%); }
+    }
   </style>
 </head>
 <body>
