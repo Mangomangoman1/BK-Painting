@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.className += ' js';</script>
+  <title>BK Custom Painting &amp; Fine Finish | Hailey, ID Painters</title>
+  <meta name="description" content="Interior, exterior, cabinet, and fine-finish painting for Hailey, Bellevue, Ketchum, Sun Valley, and the Wood River Valley. Request a free estimate." />
+  <meta name="theme-color" content="#2B2A27" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232B2A27'/%3E%3Cpath d='M6 22c5-2 14-12 20-14' stroke='%23B9894B' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Hero load choreography */
+    .hero h1 .ln > span { transform: translateY(115%); animation: riseIn 1s var(--ease) forwards; }
+    .hero h1 .ln:nth-child(1) > span { animation-delay: 0.45s; }
+    .hero h1 .ln:nth-child(2) > span { animation-delay: 0.58s; }
+    .hero h1 .ln:nth-child(3) > span { animation-delay: 0.71s; }
+    @keyframes riseIn { to { transform: translateY(0); } }
+
+    .hero-paint { animation: paintReveal 1.15s 0.15s var(--ease) both; }
+    @keyframes paintReveal {
+      from { clip-path: polygon(8% 0, 8% 0, 8% 100%, 0 100%, 2% 64%, 6% 30%); }
+      to   { clip-path: polygon(8% 0, 100% 0, 100% 100%, 0 100%, 2% 64%, 6% 30%); }
+    }
+    .hero-eyebrow, .hero-sub, .hero-actions, .hero-chips { opacity: 0; animation: fade-up 0.9s var(--ease) forwards; }
+    .hero-eyebrow { animation-delay: 0.3s; }
+    .hero-sub { animation-delay: 0.85s; }
+    .hero-actions { animation-delay: 1s; }
+    .hero-chips { animation-delay: 1.15s; }
+    .fan-deck { opacity: 0; animation: fade-up 0.9s 1.25s var(--ease) forwards; }
+    @keyframes fade-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    .fan-deck { transform: none; } /* override base rotate handled below */
+  </style>
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html" aria-label="BK Custom Painting and Fine Finish home">
+        <span class="brand-mark"><span>BK</span></span>
+        <span class="brand-text">
+          <span class="b-name">BK Custom</span>
+          <span class="b-sub">Painting &amp; Fine Finish</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#finish">Fine Finish</a>
+        <a href="#area">Service Area</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a class="nav-phone" href="tel:+12084811005">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6.5 3.5l2 4-2 1.5a12 12 0 005 5l1.5-2 4 2v3.5a2 2 0 01-2 2A16 16 0 013 7a2 2 0 012-2z"/></svg>
+          (208) 481-1005
+        </a>
+        <a class="btn btn-primary" href="contact.html">Free Estimate <span class="arr">&rarr;</span></a>
+      </div>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- mobile sheet -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#services"><span class="idx">01</span> Services</a>
+    <a href="#finish"><span class="idx">02</span> Fine Finish</a>
+    <a href="#area"><span class="idx">03</span> Service Area</a>
+    <a href="about.html"><span class="idx">04</span> About</a>
+    <a href="contact.html"><span class="idx">05</span> Contact</a>
+    <div class="mm-foot">
+      <a class="btn btn-primary" href="contact.html" style="font-size:0.8rem">Request a Free Estimate</a>
+      <a class="nav-phone" href="tel:+12084811005" style="display:inline-flex">Call (208) 481-1005</a>
+    </div>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow hero-eyebrow">Wood River Valley &middot; Est. craft since 2009</span>
+      <h1>
+        <span class="ln"><span>Fine finish painting</span></span>
+        <span class="ln"><span>for <em>Wood&nbsp;River</em></span></span>
+        <span class="ln"><span>Valley homes.</span></span>
+      </h1>
+      <p class="hero-sub">Interior, exterior, cabinet, and custom finish work for Hailey, Bellevue, Ketchum, and Sun Valley — built on careful prep, clean job sites, and details that hold up.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="contact.html">Request a Free Estimate <span class="arr">&rarr;</span></a>
+        <a class="btn btn-ghost" href="tel:+12084811005">Call (208) 481-1005</a>
+      </div>
+      <div class="hero-chips">
+        <span class="chip">Licensed &amp; Insured</span>
+        <span class="chip">15+ Years Experience</span>
+        <span class="chip">Free Estimates</span>
+        <span class="chip">Interior &amp; Exterior</span>
+      </div>
+    </div>
+
+    <div class="hero-paint">
+      <div class="fan-deck" style="transform:rotate(3deg)">
+        <div class="fd-head"><span>Fan Deck</span><span>No. 12</span></div>
+        <div class="swatch" style="background:#F5EFE6;color:#2B2A27">Plaster<span class="hex">F5EFE6</span></div>
+        <div class="swatch" style="background:#D8C8B2;color:#2B2A27">Bone<span class="hex">D8C8B2</span></div>
+        <div class="swatch" style="background:#4A5A48;color:#F5EFE6">Sage Pine<span class="hex">4A5A48</span></div>
+        <div class="swatch" style="background:#B9894B;color:#fff">Brass Stain<span class="hex">B9894B</span></div>
+        <div class="swatch" style="background:#2B2A27;color:#F5EFE6">Espresso<span class="hex">2B2A27</span></div>
+      </div>
+    </div>
+
+    <div class="scroll-cue"><span class="line"></span> Scroll</div>
+  </section>
+
+  <!-- ===================== VALUE STRIP ===================== -->
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track">
+      <span class="strip-item">Careful Surface Prep</span>
+      <span class="strip-item">Cabinet Refinishing</span>
+      <span class="strip-item">Stains &amp; Lacquers</span>
+      <span class="strip-item">Clean Job Sites</span>
+      <span class="strip-item">Color Matching</span>
+      <span class="strip-item">Trim &amp; Built-ins</span>
+      <span class="strip-item">Weather-Ready Coatings</span>
+      <span class="strip-item">Careful Surface Prep</span>
+      <span class="strip-item">Cabinet Refinishing</span>
+      <span class="strip-item">Stains &amp; Lacquers</span>
+      <span class="strip-item">Clean Job Sites</span>
+      <span class="strip-item">Color Matching</span>
+      <span class="strip-item">Trim &amp; Built-ins</span>
+      <span class="strip-item">Weather-Ready Coatings</span>
+    </div>
+  </div>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="svc-head">
+        <div data-reveal>
+          <span class="eyebrow">What we do</span>
+          <h2 class="display" style="margin-top:1.2rem">A full range of<br>finish work, done right.</h2>
+        </div>
+        <p class="lead" data-reveal data-delay="1">From a single accent wall to a full exterior repaint, every project gets the same prep, protection, and attention to the details that separate good paint from great paint.</p>
+      </div>
+
+      <div class="svc-grid">
+        <div class="svc-list" data-reveal>
+          <div class="svc-row active" tabindex="0" data-key="interior" data-name="Interior Painting" data-tag="Walls · Trim · Built-ins">
+            <span class="num">01</span>
+            <div>
+              <div class="svc-name">Interior Painting</div>
+              <p class="svc-desc">Walls, ceilings, trim, doors, and built-ins with detailed prep for clean results inside your home.</p>
+            </div>
+            <span class="plus" aria-hidden="true">+</span>
+          </div>
+          <div class="svc-row" tabindex="0" data-key="exterior" data-name="Exterior Painting" data-tag="Siding · Decks · Coatings">
+            <span class="num">02</span>
+            <div>
+              <div class="svc-name">Exterior Painting</div>
+              <p class="svc-desc">Siding, trim, decks, and doors with weather-ready coatings built for Idaho mountain conditions.</p>
+            </div>
+            <span class="plus" aria-hidden="true">+</span>
+          </div>
+          <div class="svc-row" tabindex="0" data-key="cabinet" data-name="Cabinet &amp; Fine Finish" data-tag="Sprayed · Stained · Lacquered">
+            <span class="num">03</span>
+            <div>
+              <div class="svc-name">Cabinet &amp; Fine Finish</div>
+              <p class="svc-desc">Smooth sprayed finishes, stains, lacquers, refinishing, and the careful detail work that defines a custom home.</p>
+            </div>
+            <span class="plus" aria-hidden="true">+</span>
+          </div>
+          <div class="svc-row" tabindex="0" data-key="commercial" data-name="Commercial Painting" data-tag="Offices · Shops · Rentals">
+            <span class="num">04</span>
+            <div>
+              <div class="svc-name">Commercial Painting</div>
+              <p class="svc-desc">Clean, professional paint work for offices, rentals, shops, and local businesses.</p>
+            </div>
+            <span class="plus" aria-hidden="true">+</span>
+          </div>
+          <div class="svc-row" tabindex="0" data-key="restoration" data-name="Restoration &amp; Color Match" data-tag="Antique · Touch-up · Match">
+            <span class="num">05</span>
+            <div>
+              <div class="svc-name">Restoration &amp; Color Matching</div>
+              <p class="svc-desc">Antique restoration, touch-ups, and matching existing finishes or whole-home color schemes.</p>
+            </div>
+            <span class="plus" aria-hidden="true">+</span>
+          </div>
+        </div>
+
+        <!-- specimen preview board -->
+        <div class="svc-preview" data-reveal data-delay="1" aria-hidden="true">
+          <div class="specimen show" data-key="interior" style="background:linear-gradient(180deg,#F3ECE0,#E7DECF);"></div>
+          <div class="specimen" data-key="exterior" style="background:repeating-linear-gradient(180deg,#4A5A48 0 26px,#445340 26px 27px,#4A5A48 27px 52px);"></div>
+          <div class="specimen" data-key="cabinet" style="background:radial-gradient(120% 80% at 25% 20%, rgba(255,255,255,0.35), transparent 55%), linear-gradient(150deg,#2B2A27,#3a342c);"></div>
+          <div class="specimen" data-key="commercial" style="background:linear-gradient(90deg,#2B2A27 0 49%, #B9894B 49% 50%, #F5EFE6 50% 100%);"></div>
+          <div class="specimen" data-key="restoration" style="background:repeating-linear-gradient(94deg, #7a5a33 0 3px, #8a6a3f 3px 7px, #6f4f2c 7px 11px, #9a7748 11px 14px);"></div>
+          <div class="specimen-cap">
+            <span class="sc-name">Interior Painting</span>
+            <span class="sc-tag">Walls · Trim · Built-ins</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FINE FINISH DIFFERENCE ===================== -->
+  <section class="section finish" id="finish">
+    <div class="wrap finish-grid">
+      <div data-reveal>
+        <span class="tape">Prep &middot; Protect &middot; Finish</span>
+        <span class="eyebrow">Why fine finish matters</span>
+        <h2 class="display" style="margin-top:1.2rem">Good painting starts<br>before the first coat.</h2>
+        <p class="lead">Prep, sanding, masking, surface repair, dust control, and product choice are what decide whether a finish looks clean for months — or holds up for years. That's the part most people never see, and the part we never skip.</p>
+        <p class="finish-quote" style="margin-top:2.6rem">&ldquo;Your vision, our hands — protected floors, clean lines, and a finish that earns its place in the room.&rdquo;
+          <span class="by">The BK Custom approach</span>
+        </p>
+      </div>
+
+      <div data-reveal data-delay="1">
+        <ul class="finish-list">
+          <li>
+            <span class="fi-num">01</span>
+            <div>
+              <div class="fi-title">Careful surface prep</div>
+              <p class="fi-body">Sanding, patching, caulking, and priming so coatings bond and lay down smooth.</p>
+            </div>
+          </li>
+          <li>
+            <span class="fi-num">02</span>
+            <div>
+              <div class="fi-title">Protected floors &amp; furnishings</div>
+              <p class="fi-body">Fixtures, flooring, and belongings masked and covered before a brush is opened.</p>
+            </div>
+          </li>
+          <li>
+            <span class="fi-num">03</span>
+            <div>
+              <div class="fi-title">Clean edges &amp; smooth transitions</div>
+              <p class="fi-body">Sharp tape lines, feathered repairs, and consistent sheen across every surface.</p>
+            </div>
+          </li>
+          <li>
+            <span class="fi-num">04</span>
+            <div>
+              <div class="fi-title">The right product per surface</div>
+              <p class="fi-body">Cabinet lacquers, exterior coatings, and trim enamels chosen for how they'll wear.</p>
+            </div>
+          </li>
+          <li>
+            <span class="fi-num">05</span>
+            <div>
+              <div class="fi-title">Communication, start to finish</div>
+              <p class="fi-body">A clear scope before, updates during, and a walkthrough when the work is done.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICE AREA / MAP ===================== -->
+  <section class="section area" id="area">
+    <div class="wrap area-grid">
+      <div data-reveal>
+        <span class="eyebrow">Where we work</span>
+        <h2 class="display" style="margin-top:1.2rem">Local painting for the Wood River Valley.</h2>
+        <p class="lead" style="margin-top:1.3rem">Based in Hailey and working up and down the valley — from Bellevue to Sun Valley and the outlying areas of Blaine County.</p>
+        <ul class="area-towns">
+          <li><span class="dot"></span> Hailey <span class="meta">Home base</span></li>
+          <li><span class="dot"></span> Bellevue <span class="meta">Full service</span></li>
+          <li><span class="dot"></span> Ketchum <span class="meta">Full service</span></li>
+          <li><span class="dot"></span> Sun Valley <span class="meta">Full service</span></li>
+          <li><span class="dot"></span> Wood River Valley <span class="meta">&amp; surrounding</span></li>
+        </ul>
+      </div>
+
+      <div class="map-frame" data-reveal data-delay="1">
+        <span class="map-tag">Blaine County · ID · Service Map</span>
+        <svg viewBox="0 0 600 540" role="img" aria-label="Stylized map of the Wood River Valley showing Bellevue, Hailey, Ketchum, and Sun Valley">
+          <!-- left ridge contours -->
+          <g fill="none" stroke="#4A5A48" stroke-width="1.4" opacity="0.5">
+            <path d="M60 40 C140 120 130 260 90 380 C70 440 60 480 70 510"/>
+            <path d="M100 40 C175 120 165 255 128 375 C108 435 100 475 110 508"/>
+            <path d="M140 45 C205 125 198 255 165 370 C148 425 142 470 150 505"/>
+          </g>
+          <!-- right ridge contours -->
+          <g fill="none" stroke="#4A5A48" stroke-width="1.4" opacity="0.5">
+            <path d="M540 40 C460 120 470 260 510 380 C530 440 540 480 530 510"/>
+            <path d="M500 40 C425 120 435 255 472 375 C492 435 500 475 490 508"/>
+            <path d="M460 45 C395 125 402 255 435 370 C452 425 458 470 450 505"/>
+          </g>
+          <!-- valley floor -->
+          <path d="M180 30 C235 130 250 250 245 360 C240 440 250 500 255 520 L345 520 C350 500 360 440 355 360 C350 250 365 130 420 30 Z" fill="#EFE7D9" opacity="0.55"/>
+          <!-- Big Wood River -->
+          <path d="M300 60 C285 120 320 160 300 210 C282 258 322 300 300 350 C282 396 312 440 300 500" fill="none" stroke="#B9894B" stroke-width="2.2" stroke-dasharray="2 5" stroke-linecap="round" opacity="0.85"/>
+          <!-- route 75 dotted -->
+          <path d="M312 50 L300 510" fill="none" stroke="#2B2A27" stroke-width="1" stroke-dasharray="1 7" opacity="0.4"/>
+
+          <!-- towns (north at top) -->
+          <g class="map-town">
+            <circle class="pin" cx="332" cy="120" r="5.5" fill="#B9894B" stroke="#fff" stroke-width="1.5"/>
+            <circle cx="332" cy="120" r="11" fill="none" stroke="#B9894B" stroke-width="1" opacity="0.4"/>
+            <text x="350" y="118">Sun Valley</text>
+            <text x="350" y="134" font-size="9" fill="#7d756a">north end</text>
+          </g>
+          <g class="map-town">
+            <circle class="pin" cx="288" cy="180" r="5.5" fill="#B9894B" stroke="#fff" stroke-width="1.5"/>
+            <circle cx="288" cy="180" r="11" fill="none" stroke="#B9894B" stroke-width="1" opacity="0.4"/>
+            <text x="190" y="178" text-anchor="end">Ketchum</text>
+          </g>
+          <g class="map-town">
+            <circle class="pin" cx="300" cy="320" r="6.5" fill="#2B2A27" stroke="#B9894B" stroke-width="2"/>
+            <circle cx="300" cy="320" r="13" fill="none" stroke="#2B2A27" stroke-width="1" opacity="0.35"/>
+            <text x="318" y="318" font-weight="600">Hailey</text>
+            <text x="318" y="334" font-size="9" fill="#7d756a">home base</text>
+          </g>
+          <g class="map-town">
+            <circle class="pin" cx="296" cy="450" r="5.5" fill="#B9894B" stroke="#fff" stroke-width="1.5"/>
+            <circle cx="296" cy="450" r="11" fill="none" stroke="#B9894B" stroke-width="1" opacity="0.4"/>
+            <text x="180" y="448" text-anchor="end">Bellevue</text>
+            <text x="180" y="464" font-size="9" fill="#7d756a" text-anchor="end">south end</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <div class="gallery-head">
+        <div data-reveal>
+          <span class="eyebrow">Recent finish work</span>
+          <h2 class="display" style="margin-top:1.2rem">A look at the kind<br>of work we do.</h2>
+        </div>
+        <p class="lead" data-reveal data-delay="1" style="max-width:34ch">Sample finish panels shown below. Real project photography is added as each job wraps.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gtile" data-reveal>
+          <div class="surface" style="background:radial-gradient(130% 90% at 20% 15%, rgba(255,255,255,0.28), transparent 50%), linear-gradient(155deg,#2B2A27,#403a30);"></div>
+          <span class="ph">Project photo placeholder</span>
+          <div class="gmeta"><span class="g-name">Cabinet refinishing</span><span class="g-tag">Sprayed lacquer</span></div>
+        </div>
+        <div class="gtile" data-reveal data-delay="1">
+          <div class="surface" style="background:repeating-linear-gradient(178deg,#4A5A48 0 22px,#42513e 22px 23px,#4A5A48 23px 44px);"></div>
+          <span class="ph">Project photo placeholder</span>
+          <div class="gmeta"><span class="g-name">Exterior repaint</span><span class="g-tag">Weather coating</span></div>
+        </div>
+        <div class="gtile" data-reveal data-delay="2">
+          <div class="surface" style="background:linear-gradient(180deg,#F3ECE0,#E4DACA); box-shadow: inset 0 0 0 12px #FBF7F0, inset 0 0 0 13px #D8C8B2;"></div>
+          <span class="ph">Project photo placeholder</span>
+          <div class="gmeta"><span class="g-name">Interior trim detail</span><span class="g-tag">Brushed enamel</span></div>
+        </div>
+        <div class="gtile" data-reveal data-delay="1">
+          <div class="surface" style="background:repeating-linear-gradient(96deg,#7a5a33 0 3px,#8a6a3f 3px 7px,#6f4f2c 7px 11px,#9a7748 11px 14px);"></div>
+          <span class="ph">Project photo placeholder</span>
+          <div class="gmeta"><span class="g-name">Custom stain &amp; lacquer</span><span class="g-tag">Color matched</span></div>
+        </div>
+        <div class="gtile" data-reveal data-delay="2">
+          <div class="surface" style="background:linear-gradient(120deg,#2B2A27 0 60%, #B9894B 60% 62%, #45413a 62% 100%);"></div>
+          <span class="ph">Project photo placeholder</span>
+          <div class="gmeta"><span class="g-name">Commercial refresh</span><span class="g-tag">Low-downtime</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROCESS ===================== -->
+  <section class="section process" id="process">
+    <div class="wrap">
+      <div style="max-width:640px" data-reveal>
+        <span class="eyebrow">How it works</span>
+        <h2 class="display" style="margin-top:1.2rem">Three steps from<br>idea to finished room.</h2>
+      </div>
+      <div class="steps">
+        <div class="step" data-reveal>
+          <div class="s-node">01</div>
+          <h3>Tell us about it</h3>
+          <p>Interior, exterior, cabinet, commercial, or specialty finish — share the project and a few details about the space.</p>
+        </div>
+        <div class="step" data-reveal data-delay="1">
+          <div class="s-node">02</div>
+          <h3>Walkthrough &amp; estimate</h3>
+          <p>We review surfaces, prep needs, materials, and timeline, then put together a clear, no-pressure estimate.</p>
+        </div>
+        <div class="step" data-reveal data-delay="2">
+          <div class="s-node">03</div>
+          <h3>Prep, paint, finish clean</h3>
+          <p>The crew protects the space, completes the work to spec, and leaves the site clean with a final walkthrough.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== QUOTE ===================== -->
+  <section class="section quote" id="quote">
+    <div class="wrap quote-grid">
+      <div class="quote-aside" data-reveal>
+        <span class="eyebrow">Free estimate</span>
+        <h2 class="display" style="margin-top:1.2rem">Let's price out<br>your project.</h2>
+        <p class="lead">Tell us a little about what you have in mind and we'll follow up to schedule a walkthrough. Estimates are always free, and there's no obligation.</p>
+        <div class="qa-contact">
+          <div class="qa-line">
+            <span class="qa-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6.5 3.5l2 4-2 1.5a12 12 0 005 5l1.5-2 4 2v3.5a2 2 0 01-2 2A16 16 0 013 7a2 2 0 012-2z"/></svg></span>
+            <span><span class="qa-label">Call or text</span><br><span class="qa-val">(208) 481-1005</span></span>
+          </div>
+          <div class="qa-line">
+            <span class="qa-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 6l9 6 9-6M3 6h18v12H3z"/></svg></span>
+            <span><span class="qa-label">Email</span><br><span class="qa-val">hello@bkcustomfinish.com</span></span>
+          </div>
+          <div class="qa-line">
+            <span class="qa-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <span><span class="qa-label">Service area</span><br><span class="qa-val">Hailey &amp; the Wood River Valley</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div data-reveal data-delay="1">
+        <form class="ticket" id="estimate-form">
+          <div class="ticket-head">
+            <span class="th-title">Estimate Request</span>
+            <span class="th-no">No. BK-2026</span>
+          </div>
+          <div class="ticket-body">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" placeholder="(208) 000-0000" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@email.com" />
+            </div>
+            <div class="field">
+              <label for="location">Project location</label>
+              <input id="location" name="location" type="text" placeholder="Hailey, ID" />
+            </div>
+            <div class="field">
+              <label for="type">Project type</label>
+              <select id="type" name="type">
+                <option>Interior painting</option>
+                <option>Exterior painting</option>
+                <option>Cabinet &amp; fine finish</option>
+                <option>Commercial</option>
+                <option>Restoration / color match</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="timeline">Approx. timeline</label>
+              <select id="timeline" name="timeline">
+                <option>As soon as possible</option>
+                <option>Within a month</option>
+                <option>1–3 months</option>
+                <option>Just planning</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="message">Tell us about the project</label>
+              <textarea id="message" name="message" placeholder="Rooms, surfaces, colors, anything you'd like us to know…"></textarea>
+            </div>
+            <div class="dropzone">＋ Add photos (optional) — drag &amp; drop or browse</div>
+          </div>
+          <div class="ticket-foot">
+            <p class="tf-note">We typically reply within one business day. No spam, ever.</p>
+            <button type="submit" class="btn btn-brass">Request Estimate <span class="arr">&rarr;</span></button>
+          </div>
+        </form>
+
+        <div class="ticket form-success" style="margin-top:0">
+          <div class="fs-mark"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-11"/></svg></div>
+          <h3>Request received</h3>
+          <p>Thanks — this is a mockup form, so nothing was sent. On the live site, BK Custom would follow up within one business day to schedule your walkthrough.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark"><span>BK</span></span>
+            <span class="brand-text">
+              <span class="b-name">BK Custom</span>
+              <span class="b-sub">Painting &amp; Fine Finish</span>
+            </span>
+          </a>
+          <p class="footer-blurb">A local Wood River Valley painting contractor focused on careful prep, clean execution, and finishes built around your vision.</p>
+        </div>
+        <div class="f-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Interior Painting</a></li>
+            <li><a href="#services">Exterior Painting</a></li>
+            <li><a href="#services">Cabinet &amp; Fine Finish</a></li>
+            <li><a href="#services">Commercial</a></li>
+            <li><a href="#services">Restoration</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Service Area</h4>
+          <ul>
+            <li>Hailey, ID</li>
+            <li>Bellevue, ID</li>
+            <li>Ketchum, ID</li>
+            <li>Sun Valley, ID</li>
+            <li>Wood River Valley</li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Get in touch</h4>
+          <ul>
+            <li><a href="tel:+12084811005">(208) 481-1005</a></li>
+            <li><a href="mailto:hello@bkcustomfinish.com">hello@bkcustomfinish.com</a></li>
+            <li><a href="contact.html">Request an estimate</a></li>
+            <li><a href="about.html">About BK Custom</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> BK Custom Painting &amp; Fine Finish</p>
+        <p>Hailey &middot; Bellevue &middot; Ketchum &middot; Sun Valley</p>
+      </div>
+      <p class="footer-note">Mockup site for presentation purposes. Phone number, business name, licensing, and project imagery to be verified before launch.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
